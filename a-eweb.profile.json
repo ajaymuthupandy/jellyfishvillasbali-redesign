@@ -1,0 +1,18 @@
+{
+  "site": "jellyfishvillasbali",
+  "originalUrl": "https://www.jellyfishvillasbali.com",
+  "originalDomain": "jellyfishvillasbali.com",
+  "siteType": "single-page",
+  "industry": "villa",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Bodoni Moda", "allowed": ["Bodoni Moda", "__Bodoni_Moda", "Georgia"], "maxFamilies": 1 },
+  "colours": { "brand": ["#262d40", "#e9e4d8"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": { "maxSideMarginPx": 64, "maxSectionPaddingPx": 96, "maxFooterVh": 0.4, "footerFitsWithLastSection": true, "sectionsFitOneScreen": "single-page", "exemptSelectors": [] },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": { "primary": "Luxury Editorial", "supporting": ["Parallax Layering", "3D image flip"], "layout": ["One-page scrolling", "Bento"], "interaction": ["Scroll-triggered animation", "Slider", "Flip cards", "Expanding panels"] },
+  "notes": ["Logo is a custom didone wordmark; Bodoni Moda is the closest open font. Original body font was Typekit 'europa'."]
+}
